@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schemas.liberu.dev/module/v1.json",
+  "name": "payment-core-filament",
+  "display_name": "Payment Gateway Administration",
+  "description": "Filament administration for payment gateways: activation, test and live mode, encrypted credentials, payment methods and connection tests.",
+  "version": "1.0.0",
+  "category": "presentation",
+  "provider": "Liberu\\Payment\\CoreFilament\\PaymentCoreFilamentServiceProvider",
+  "requires": {
+    "php": "^8.5",
+    "laravel": "^13.0",
+    "packages": {
+      "liberusoftware/payment-contracts": "^1.2",
+      "liberusoftware/payment-core": "^2.1"
+    }
+  },
+  "suggests": [],
+  "presentation": {
+    "filament": {
+      "admin": [
+        "Liberu\\Payment\\CoreFilament\\PaymentCoreFilamentPlugin"
+      ]
+    }
+  },
+  "capabilities": [
+    "payments.administration.filament"
+  ],
+  "default_enabled": true,
+  "features": [
+    "Installed gateway list with availability status",
+    "Enable and disable gateways",
+    "Test and live mode",
+    "Encrypted credentials, masked after saving",
+    "Payment method selection",
+    "Connection tests"
+  ]
+}

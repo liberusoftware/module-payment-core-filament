@@ -1,0 +1,53 @@
+{
+  "name": "liberusoftware/payment-core-filament",
+  "description": "Filament administration for Liberu Payment Core: installed gateways, activation, test and live mode, encrypted credentials, payment methods and connection tests.",
+  "version": "1.0.0",
+  "type": "liberu-module",
+  "license": "MIT",
+  "require": {
+    "php": "^8.5",
+    "filament/actions": "^5.11.0",
+    "filament/filament": "^5.11.0",
+    "filament/forms": "^5.11.0",
+    "filament/infolists": "^5.11.0",
+    "filament/notifications": "^5.11.0",
+    "filament/schemas": "^5.11.0",
+    "filament/support": "^5.11.0",
+    "filament/tables": "^5.11.0",
+    "liberusoftware/payment-contracts": "^1.2",
+    "liberusoftware/payment-core": "^2.1",
+    "livewire/livewire": "^4.0"
+  },
+  "suggest": {
+    "liberusoftware/module-manager": "Lists payment adapter modules that are installed but not active."
+  },
+  "autoload": {
+    "psr-4": {
+      "Liberu\\Payment\\CoreFilament\\": "src/"
+    }
+  },
+  "extra": {
+    "liberu": {
+      "name": "payment-core-filament"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Liberu\\Payment\\CoreFilament\\Tests\\": "tests/"
+    }
+  },
+  "require-dev": {
+    "liberusoftware/module-manager": "^1.10",
+    "liberusoftware/package-testbench": "^1.7",
+    "pestphp/pest": "^5.3.3"
+  },
+  "scripts": {
+    "test": "pest"
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true,
+      "liberusoftware/composer-installer": true
+    }
+  }
+}
